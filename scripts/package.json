@@ -6,7 +6,7 @@
   "dependencies": {
     "csv-parse": "^7.0.2",
     "feedparser": "^2.6.0",
-    "axios": "^1.20.0"
+    "axios": "^1.22.0"
   },
   "license": "MIT",
   "engines": {
